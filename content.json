@@ -1,0 +1,82 @@
+{
+  "instagram": "https://www.instagram.com/the_onyx_dev/",
+  "github": "https://github.com/theonyxdev",
+  "projects": [
+    {
+      "id": "session-lab", "title": "Выйти везде", "badge": "Новое",
+      "text": "Ты вышел отовсюду, а чужой всё ещё в твоём аккаунте. Стенд, где это видно своими глазами, и фикс.",
+      "tech": "Angular, Spring Boot, Keycloak", "keywords": "session hijacking угон сессии cookie куки браслет java аккаунт",
+      "links": [["Код на GitHub", "https://github.com/theonyxdev/session-lab"]]
+    },
+    {
+      "id": "algorithms", "title": "Алгоритмы-персонажи", "badge": "Играть",
+      "text": "Враг, который уже знает дорогу. Соперник, который не проигрывает. Поиграй с каждым и посмотри код.",
+      "tech": "TypeScript, Python", "keywords": "игра крестики нолики навигатор лабиринт мир опечатка",
+      "links": [
+        ["A*", "https://theonyxdev.github.io/onyx_algorithms/astar/play"],
+        ["Дейкстра", "https://theonyxdev.github.io/onyx_algorithms/dijkstra/play"],
+        ["Минимакс", "https://theonyxdev.github.io/onyx_algorithms/minimax/play"],
+        ["Шум Перлина", "https://theonyxdev.github.io/onyx_algorithms/perlin/play"],
+        ["Левенштейн", "https://theonyxdev.github.io/onyx_algorithms/levenshtein/play"],
+        ["Код", "https://github.com/theonyxdev/onyx_algorithms"]
+      ]
+    },
+    {
+      "id": "eves-notebook", "title": "Блокнот Евы", "badge": "Играть",
+      "text": "Алиса доказывает, что знает секрет. Сыграй за Еву и попробуй его украсть.",
+      "tech": "TypeScript", "keywords": "алиса боб alice bob шнорр секрет криптография",
+      "links": [["Открыть", "https://theonyxdev.github.io/eves-notebook/"], ["Код", "https://github.com/theonyxdev/eves-notebook"]]
+    },
+    {
+      "id": "draw-to-sound", "title": "Нарисуй звук", "badge": "Играть",
+      "text": "Рисуешь картинку, и она становится звуком. Потом её видно на спектрограмме.",
+      "tech": "JavaScript", "keywords": "спектрограмма череп картинка в звуке музыка", "video": "spectrogram",
+      "links": [["Открыть", "https://theonyxdev.github.io/draw-to-sound/"], ["Код", "https://github.com/theonyxdev/draw-to-sound"]]
+    },
+    {
+      "id": "terminal3d", "title": "3D в терминале", "badge": "Скачать",
+      "text": "Трёхмерные модели в обычной консоли. Ни одной картинки, только символы.",
+      "tech": "Rust", "keywords": "terminal3d консоль куб символы",
+      "links": [["Скачать", "https://github.com/theonyxdev/terminal3d/releases/latest"], ["Код", "https://github.com/theonyxdev/terminal3d"]]
+    }
+  ],
+  "scripts": [
+    {
+      "id": "wifi", "title": "Найти двойника Wi-Fi", "file": "wifi_watch.py",
+      "text": "Предупредит, если рядом появилась вторая точка с именем твоей сети. Для Windows.",
+      "keywords": "evil twin злой двойник кафе вайфай wifi", "video": "evil-twin",
+      "command": "python wifi_watch.py --demo",
+      "links": [["Скачать", "https://github.com/theonyxdev/wifi_watch/archive/refs/heads/main.zip"], ["Код", "https://github.com/theonyxdev/wifi_watch"]]
+    },
+    {
+      "id": "usb", "title": "Поймать флешку, которая печатает", "file": "usb_watch.py",
+      "text": "Заметит, что воткнутая «флешка» на самом деле клавиатура. Для Windows.",
+      "keywords": "usb флешка клавиатура rubber ducky badusb",
+      "command": "python usb_watch.py --demo",
+      "links": [["Скачать", "https://github.com/theonyxdev/usb_watch/archive/refs/heads/main.zip"], ["Код", "https://github.com/theonyxdev/usb_watch"]]
+    }
+  ],
+  "videos": [
+    {"id": "evil-twin", "title": "Два Wi-Fi с одним именем", "topic": "Безопасность", "reel": "reel/DgdiIwmRp1M", "code": "wifi", "keywords": "evil twin кафе двойник вайфай"},
+    {"id": "agentsmd", "title": "ИИ читает записку и ставит вирус", "topic": "Безопасность", "reel": "reel/DgnQ5E8R4XY", "keywords": "agents.md загрузки агент"},
+    {"id": "dns-spoofing", "title": "Набрал адрес банка, а открылся не банк", "topic": "Безопасность", "reel": "reel/DgiAhGZuooF", "keywords": "dns спуфинг"},
+    {"id": "ad-tracking", "title": "Почему реклама тебя преследует", "topic": "Безопасность", "reel": "reel/DgfkemsRy6X", "keywords": "кроссовки телефон подслушивает"},
+    {"id": "pwned-check", "title": "Твой email уже слили?", "topic": "Безопасность", "reel": "reel/Dga0y5FRfOG", "keywords": "утечка пароль почта"},
+    {"id": "phishing-site", "title": "Какой сайт украдёт пароль?", "topic": "Безопасность", "reel": "reel/DgZ5Gm8RFbR", "keywords": "фишинг https замок банк"},
+    {"id": "arp-short", "title": "Кто-то читает твой трафик в кафе", "topic": "Безопасность", "reel": "reel/DgZ47O7x_WC", "keywords": "arp спуфинг wifi"},
+    {"id": "wifi-sensing", "title": "Wi-Fi видит, как ты ходишь", "topic": "Безопасность", "reel": "p/Dge4xv8EdSc", "keywords": "карусель квартира"},
+    {"id": "astar", "title": "Ты за стеной, а он знает дорогу", "topic": "Алгоритмы", "reel": "reel/DgkJaY_Ra0c", "code": "algorithms", "keywords": "a* a-star враг игра"},
+    {"id": "dijkstra", "title": "Объезд, который быстрее", "topic": "Алгоритмы", "reel": "reel/DgnLVpRR1Ib", "code": "algorithms", "keywords": "дейкстра навигатор"},
+    {"id": "minimax", "title": "Соперник, который не проигрывает", "topic": "Алгоритмы", "reel": "reel/DgnMPb3Rj9-", "code": "algorithms", "keywords": "минимакс крестики нолики"},
+    {"id": "perlin", "title": "Целый мир из одного числа", "topic": "Алгоритмы", "reel": "reel/DgnNTfax5pj", "code": "algorithms", "keywords": "шум перлина сид майнкрафт"},
+    {"id": "binary-search", "title": "Угадаю число за 20 вопросов", "topic": "Алгоритмы", "reel": "reel/DgZ5X9txxIT", "keywords": "бинарный поиск миллион"},
+    {"id": "spectrogram", "title": "Этот звук выглядит как череп", "topic": "Как это работает", "reel": "reel/DgdAk7FRNI3", "code": "draw-to-sound", "keywords": "спектрограмма"},
+    {"id": "cpu-second", "title": "Одна секунда процессора", "topic": "Как это работает", "reel": "reel/Dgnu3IXxii_", "keywords": "музыка планировщик"},
+    {"id": "y2038", "title": "База не знает 2099 год", "topic": "Как это работает", "reel": "reel/DgjEITVRjw8", "keywords": "проблема 2038 mysql timestamp"},
+    {"id": "zip-quine", "title": "Файл, который содержит себя", "topic": "Как это работает", "reel": "reel/DgZ5hhTxQf4", "keywords": "zip quine архив"},
+    {"id": "at-least-once", "title": "100 круток по 1% это не 100%", "topic": "Математика", "reel": "reel/DgaaUQxR83i", "keywords": "гача лутбокс вероятность"},
+    {"id": "float-sum", "title": "0.1 + 0.2 это не 0.3", "topic": "Математика", "reel": "reel/DgZ5OnxRNuW", "keywords": "python float компьютер складывать"},
+    {"id": "overfit", "title": "Нейросеть без ошибок бесполезна", "topic": "ИИ", "reel": "reel/DgZ4wPgRekW", "keywords": "переобучение"},
+    {"id": "neuron", "title": "Как работает нейрон", "topic": "ИИ", "reel": "reel/DgZ4m9cR1K-", "keywords": "relu активация"}
+  ]
+}
