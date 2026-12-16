@@ -3,7 +3,13 @@
   "github": "https://github.com/theonyxdev",
   "projects": [
     {
-      "id": "session-lab", "title": "Выйти везде", "badge": "Новое",
+      "id": "aquarium", "title": "Аквариум", "badge": "Новое",
+      "text": "Свой Instagram с нуля на одном ноутбуке. Залей в базу 10 миллионов постов одной командой и посмотри, почему лента тормозит.",
+      "tech": "Java, PostgreSQL, Angular", "keywords": "instagram инстаграм соцсеть база данных индекс sql explain docker spring", "video": "slow-feed",
+      "links": [["Код на GitHub", "https://github.com/onyx-aquarium/aquarium"]]
+    },
+    {
+      "id": "session-lab", "title": "Выйти везде", "badge": "Код",
       "text": "Ты вышел отовсюду, а чужой всё ещё в твоём аккаунте. Стенд, где это видно своими глазами, и фикс.",
       "tech": "Angular, Spring Boot, Keycloak", "keywords": "session hijacking угон сессии cookie куки браслет java аккаунт",
       "links": [["Код на GitHub", "https://github.com/theonyxdev/session-lab"]]
@@ -57,6 +63,22 @@
     }
   ],
   "videos": [
+    {"id": "slow-feed", "title": "База прочитала 10 миллионов постов ради 10", "topic": "Как это работает", "reel": "reel/DhBfKVjxFAt", "code": "aquarium", "keywords": "instagram индекс postgresql sql лента"},
+    {"id": "png-noise", "title": "Что весит больше, закат или чёрный квадрат?", "topic": "Как это работает", "reel": "reel/Dg97RfLjVgR", "keywords": "png сжатие картинка"},
+    {"id": "jwt-revoke", "title": "Сменил пароль, а чужой всё ещё читает", "topic": "Безопасность", "reel": "reel/Dg8LObaRItP", "keywords": "jwt токен сеанс"},
+    {"id": "race-condition", "title": "Один билет купили двое", "topic": "Как это работает", "reel": "reel/Dg8AoOIRqUd", "keywords": "гонка race condition java транзакция концерт"},
+    {"id": "tls-intercept", "title": "HTTPS работает, а сосед читает", "topic": "Безопасность", "reel": "reel/Dg7pHzFRc3A", "keywords": "tls сертификат кафе wifi"},
+    {"id": "request-path", "title": "Откуда прилетело это видео?", "topic": "Как это работает", "reel": "reel/Dg47IdFRm6C", "keywords": "cdn сервер интернет traceroute"},
+    {"id": "photo-trip", "title": "Телефон выключен. Фото дошло?", "topic": "Как это работает", "reel": "reel/Dg3Sa66xga_", "keywords": "signal мессенджер шифрование"},
+    {"id": "boids-reel", "title": "Ни слова о стае. А она летит", "topic": "Алгоритмы", "reel": "reel/Dg2MWqDRB7M", "keywords": "boids птицы стая"},
+    {"id": "session-hijacking", "title": "Ты вышел. Чужой остался", "topic": "Безопасность", "reel": "reel/Dg0JIohRjiQ", "code": "session-lab", "keywords": "cookie куки угон сессии"},
+    {"id": "caller-id", "title": "Номер банка. Звонит мошенник", "topic": "Безопасность", "reel": "reel/Dgxt0ayRiqc", "keywords": "caller id spoofing подмена номера"},
+    {"id": "terminal3d-02", "title": "Это не игра. Это терминал", "topic": "Алгоритмы", "reel": "reel/DgvKayORwIL", "code": "terminal3d", "keywords": "rust консоль 3d"},
+    {"id": "terminal-cube", "title": "0 изображений. Только символы", "topic": "Алгоритмы", "reel": "reel/DgugiMtuNWz", "code": "terminal3d", "keywords": "rust консоль куб 3d"},
+    {"id": "alice-bob-arp", "title": "Твой интернет идёт через Еву", "topic": "Безопасность", "reel": "reel/DgsyTanO6sU", "keywords": "алиса боб arp wifi vpn"},
+    {"id": "alice-bob-01", "title": "Секрет не показала. Боб поверил", "topic": "Безопасность", "reel": "reel/DgsfLhBxCyW", "code": "eves-notebook", "keywords": "алиса ева шнорр нулевое разглашение"},
+    {"id": "passkey", "title": "Код из СМС не спасёт", "topic": "Безопасность", "reel": "reel/DgqZkwRCWkY", "keywords": "passkey фишинг пароль"},
+    {"id": "usb-keyboard", "title": "Думаешь, флешка? Это клавиатура", "topic": "Безопасность", "reel": "reel/DgqIGUWOG-6", "code": "usb", "keywords": "usb badusb"},
     {"id": "evil-twin", "title": "Два Wi-Fi с одним именем", "topic": "Безопасность", "reel": "reel/DgdiIwmRp1M", "code": "wifi", "keywords": "evil twin кафе двойник вайфай"},
     {"id": "agentsmd", "title": "ИИ читает записку и ставит вирус", "topic": "Безопасность", "reel": "reel/DgnQ5E8R4XY", "keywords": "agents.md загрузки агент"},
     {"id": "dns-spoofing", "title": "Набрал адрес банка, а открылся не банк", "topic": "Безопасность", "reel": "reel/DgiAhGZuooF", "keywords": "dns спуфинг"},
