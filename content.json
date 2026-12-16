@@ -15,6 +15,12 @@
       "links": [["Код на GitHub", "https://github.com/theonyxdev/session-lab"]]
     },
     {
+      "id": "boids", "title": "Стая из трёх правил", "badge": "Играть",
+      "text": "Сотни птиц и ни слова о стае в коде. Выключай правила по одному и разгоняй стаю пальцем.",
+      "tech": "TypeScript, Python", "keywords": "boids птицы стая эмерджентность симуляция правила", "video": "boids-reel",
+      "links": [["Открыть", "https://theonyxdev.github.io/onyx_algorithms/boids/play"], ["Код", "https://github.com/theonyxdev/onyx_algorithms/blob/main/algorithms/boids/boids.ts"]]
+    },
+    {
       "id": "algorithms", "title": "Алгоритмы-персонажи", "badge": "Играть",
       "text": "Враг, который уже знает дорогу. Соперник, который не проигрывает. Поиграй с каждым и посмотри код.",
       "tech": "TypeScript, Python", "keywords": "игра крестики нолики навигатор лабиринт мир опечатка",
@@ -24,6 +30,7 @@
         ["Минимакс", "https://theonyxdev.github.io/onyx_algorithms/minimax/play"],
         ["Шум Перлина", "https://theonyxdev.github.io/onyx_algorithms/perlin/play"],
         ["Левенштейн", "https://theonyxdev.github.io/onyx_algorithms/levenshtein/play"],
+        ["Boids", "https://theonyxdev.github.io/onyx_algorithms/boids/play"],
         ["Код", "https://github.com/theonyxdev/onyx_algorithms"]
       ]
     },
@@ -70,7 +77,7 @@
     {"id": "tls-intercept", "title": "HTTPS работает, а сосед читает", "topic": "Безопасность", "reel": "reel/Dg7pHzFRc3A", "keywords": "tls сертификат кафе wifi"},
     {"id": "request-path", "title": "Откуда прилетело это видео?", "topic": "Как это работает", "reel": "reel/Dg47IdFRm6C", "keywords": "cdn сервер интернет traceroute"},
     {"id": "photo-trip", "title": "Телефон выключен. Фото дошло?", "topic": "Как это работает", "reel": "reel/Dg3Sa66xga_", "keywords": "signal мессенджер шифрование"},
-    {"id": "boids-reel", "title": "Ни слова о стае. А она летит", "topic": "Алгоритмы", "reel": "reel/Dg2MWqDRB7M", "keywords": "boids птицы стая"},
+    {"id": "boids-reel", "title": "Ни слова о стае. А она летит", "topic": "Алгоритмы", "reel": "reel/Dg2MWqDRB7M", "code": "boids", "keywords": "boids птицы стая"},
     {"id": "session-hijacking", "title": "Ты вышел. Чужой остался", "topic": "Безопасность", "reel": "reel/Dg0JIohRjiQ", "code": "session-lab", "keywords": "cookie куки угон сессии"},
     {"id": "caller-id", "title": "Номер банка. Звонит мошенник", "topic": "Безопасность", "reel": "reel/Dgxt0ayRiqc", "keywords": "caller id spoofing подмена номера"},
     {"id": "terminal3d-02", "title": "Это не игра. Это терминал", "topic": "Алгоритмы", "reel": "reel/DgvKayORwIL", "code": "terminal3d", "keywords": "rust консоль 3d"},
